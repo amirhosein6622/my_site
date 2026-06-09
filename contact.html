@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>contact</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="cursor" id="cursor"></div><div class="cursor-trail" id="cursorTrail"></div>
+
+<nav>
+<div class="logo">AH.</div>
+<ul class="nav-links">
+<li><a href="index.html">خانه</a></li>
+<li><a href="about.html">درباره‌ام</a></li>
+<li><a href="goals.html">اهداف</a></li>
+<li><a href="skills.html">تخصص</a></li>
+<li><a href="interests.html">علایق</a></li>
+<li><a href="gallery.html">گالری</a></li>
+<li><a href="contact.html">تماس</a></li>
+</ul>
+</nav>
+
+<section id="contact">
+  <div class="section-wrap">
+    <div class="section-header reveal">
+      <div class="section-tag tag-pink">💬 تماس</div>
+      <h2 class="section-title">بیا <span>حرف بزنیم!</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>خوشحال می‌شم باهام در ارتباط باشی 😊</h3>
+        <p>اگه سوالی داری، می‌خوای با هم پروژه کار کنیم، یا فقط می‌خوای سلام بدی — همیشه پاسخگوام!</p>
+        <div class="social-links">
+          <a href="#" class="social-link">
+            <span class="social-icon">📧</span>
+            <span>ایمیل: amirhossein@example.com</span>
+          </a>
+          <a href="#" class="social-link">
+            <span class="social-icon">📱</span>
+            <span>تلگرام: @amirhossein</span>
+          </a>
+          <a href="#" class="social-link">
+            <span class="social-icon">📸</span>
+            <span>اینستاگرام: @amirhossein.dev</span>
+          </a>
+        </div>
+      </div>
+      <div class="db-form reveal">
+        <h3>📝 فرم تماس</h3>
+        <p>پیامت ذخیره می‌شه — پاسخ می‌دم!</p>
+        <div class="form-group">
+          <label>اسمت چیه؟ *</label>
+          <input type="text" id="msgName" placeholder="مثلاً: علی رضایی">
+        </div>
+        <div class="form-group">
+          <label>موضوع</label>
+          <select id="msgSubject">
+            <option value="">انتخاب کن...</option>
+            <option value="همکاری">پیشنهاد همکاری</option>
+            <option value="سوال">سوال فنی</option>
+            <option value="سلام">فقط سلام! 👋</option>
+            <option value="نظر">نظر و پیشنهاد</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>پیامت *</label>
+          <textarea id="msgText" placeholder="اینجا بنویس..."></textarea>
+        </div>
+        <button class="btn-submit" onclick="saveMessage()">ارسال پیام 🚀</button>
+        <div class="db-messages" id="dbMessages">
+          <h4>📬 پیام‌های دریافتی</h4>
+          <div class="msg-list" id="msgList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer><div class="footer-logo">امیرحسین علی‌نژاد</div><p>دانش‌آموز پایه یازدهم رشته شبکه و نرم‌افزار</p></footer>
+<script src="script.js"></script></body></html>
